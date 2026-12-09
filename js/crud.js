@@ -64,6 +64,7 @@ export async function getAll_tasks() {
         try {
             const response = await fetch('./data/tasks.json');
             const data = await response.json();
+            console.log(data);
             localStorage.setItem("tasks", JSON.stringify(data));
             const resultat = await data;
             console.log(resultat);
