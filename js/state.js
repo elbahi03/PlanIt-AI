@@ -16,7 +16,7 @@ export function api() {
         } else {
             const p = document.createElement("p");
             p.textContent = "remplir le key Api";
-            p.className = "text-500-red m-auto"
+            p.className = "text-red-500 m-auto"
             const form = document.querySelector("form");
             form.appendChild(p);
             setTimeout(() => {
@@ -32,7 +32,7 @@ export function api() {
     show.addEventListener("click", () => {
         if (input.type === "password") {
             input.type = "text";
-        }else if (input.type = "text"){
+        } else {
             input.type = "password";
         }
     })

@@ -29,12 +29,12 @@ export async function getAll() {
 
 // get element localement by id :
 export async function getByid(id) {
-    if (card) {
-        card = card.find((card) => card.id === id);
-        if (card === undefined) {
+    if (card.length !== 0) {
+        const trouve = card.find((c) => c.id === id);
+        if (trouve === undefined) {
             return "il n'a pas cette projet , plaise recherche encore"
         } else {
-            return card;
+            return trouve;
         }
     } else {
         try {
@@ -165,7 +165,7 @@ export async function updateStatut(id_task, status, id) {
 }
 
 // UPDATE ALL OBJ
-export async function Update(id_task, task_update) {
+export async function Update(id_task, task_update, id) {
     if (card_task.length != 0) {
         const task = card_task.find(task => task.id === id_task && task.projectId === id)
         if (task) {
@@ -239,9 +239,6 @@ export async function traitement_data(projet) {
             throw new Error("votre choix n'a pas disponnible * .");
         }
 
-        projet.CreateAt = Date.now();
-        projet.UpdateAt = null;
-        projet.id = count++;
         const task_reponce = await creation_tasks(projet);
         console.log(task_reponce);
 
@@ -286,7 +283,7 @@ export function affiche_allprojet_api(){
     if(projet_ai.length !== 0 ){
         return projet_ai ;
     } else {
-        return "« Aucun projet pour le moment, créez-en un  pour générer votre premier plan. »";
+        return [];
     } 
 }
 
@@ -295,26 +292,22 @@ export function affiche_projetById_api(id){
     if(projet_ai.length !== 0 ){
         let find = projet_ai.find( (card) => card.id === id );
         if ( find === undefined ) {
-            return [];
+            return { nom: "Projet introuvable", description: "" };
         } else {
             return find;
         }
     }else {
-        return "« Aucun projet pour le moment, créez-en un pour générer votre premier plan. »";
+        return { nom: "Projet introuvable", description: "" };
     }
 }
 
 // function for get taskes with projet_id :
 export function affiche_tasksByprojetId_api(id){
     if(task_ai.length !== 0 ){
-        let find = task_ai.find( (task) => task.projectId === id );
-        if ( find === undefined ) {
-            return [];
-        } else {
-            return find;
-        }
+        let find = task_ai.filter( (task) => task.projectId === id );
+        return find;
     }else {
-        return "« Aucun projet pour le moment, créez-en un pour générer votre premier plan. »";
+        return [];
     }
 }
 
@@ -329,6 +322,7 @@ export async function gettasks_AiDo(id) {
             return find;
         }
     }
+    return [];
 }
 
 // affiche task en cours d'un projet :
@@ -341,6 +335,7 @@ export async function gettasks_AiCours(id) {
             return find;
         }
     }
+    return [];
 }
 
 // affiche tasks done d'un projet :
@@ -353,13 +348,14 @@ export async function gettasks_AiDone(id) {
             return find;
         }
     }
+    return [];
 }
 
 // UPDATE ALL OBJ
 export async function Update_statut(id_task, task_update, id) {
     if (task_ai.length != 0) {
         const task = task_ai.find(task => task.id === id_task && task.projectId === id)
-        if (task.length != 0) {
+        if (task) {
             task.status = task_update;
             console.log(task);
             localStorage.setItem("task_ai", JSON.stringify(task_ai));

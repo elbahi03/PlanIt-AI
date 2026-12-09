@@ -1,9 +1,9 @@
 export const MODELE = "gemini-3.5-flash-lite";
 export const URL_API = `https://generativelanguage.googleapis.com/v1beta/models/${MODELE}:generateContent`;
-const API_KEY = sessionStorage.getItem("key_api");
 
 
 export async function creation_tasks(projet) {
+    const API_KEY = sessionStorage.getItem("key_api");
     if (!API_KEY) throw new Error("Cle API manquante : ouvrer Parametres et saisissez votre cle .");
     let reponse;
     try { 
