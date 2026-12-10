@@ -107,10 +107,10 @@
             </button>
         </div>
     </header>
-    <section class="p-[30px] overscroll-y-auto ml-[70px] w-full">
-        <div class="flex justify-between w-full mb-[30px] pb-[15px] border-b border-[#6F41EAff] my-4">
+    <section class="p-[15px] sm:p-[30px] overscroll-y-auto ml-[70px] w-full min-w-0">
+        <div class="flex justify-between w-full mb-[30px] pb-[15px] border-b border-[#6F41EAff] my-4 gap-3">
             <div>
-            <h1 class="text-[40px] text-[#6F41EAff] font-bold">Projet : <span id="name_projet"></span></h1>
+            <h1 class="text-[24px] sm:text-[32px] lg:text-[40px] text-[#6F41EAff] font-bold">Projet : <span id="name_projet"></span></h1>
             <p id="p_desc" class="ml-5 mt-2 text-[15px] text-[#06255Bff]"></p>
             </div>
             <details>
@@ -146,17 +146,17 @@
             </details>
         </div>
         <div id="section" class="w-full">
-            <h2 class="text-[25px] text-[#6F41EAff] font-bold mb-[20px]">Votre tasks :</h2>
-            <div class="flex justify-center gap-10">
-                <div class="colone pb-5 w-[40%]  border-[#6F41EAff] border-1 rounded-lg">
+            <h2 class="text-[20px] sm:text-[25px] text-[#6F41EAff] font-bold mb-[20px]">Votre tasks :</h2>
+            <div class="flex flex-col xl:flex-row justify-center gap-6 xl:gap-10">
+                <div class="colone pb-5 w-full xl:w-[40%]  border-[#6F41EAff] border-1 rounded-lg">
                     <h3 class="m-auto text-[15px] text-center text-[#06255Bff] py-5">To Do</h3>
                     <div id="Do" class=" w-[80%] m-auto flex flex-col items-start justify-start gap-5" data-status = "To Do"></div>
                 </div>
-                <div class="colone pb-5 w-[40%]  border-[#6F41EAff] border-1 rounded-lg">
+                <div class="colone pb-5 w-full xl:w-[40%]  border-[#6F41EAff] border-1 rounded-lg">
                     <h3 class="m-auto text-[15px] text-center text-[#06255Bff] py-5" >En cours</h3>
                     <div id="Cours" class=" w-[80%] m-auto flex flex-col items-start justify-start gap-5" data-status="En cours" ></div>
                 </div>
-                <div class="colone pb-5 w-[40%]  border-[#6F41EAff] border-1 rounded-lg">
+                <div class="colone pb-5 w-full xl:w-[40%]  border-[#6F41EAff] border-1 rounded-lg">
                     <h3 class="m-auto text-[15px] text-center text-[#06255Bff] py-5" >Done</h3>
                     <div id="Done" class=" w-[80%] m-auto flex flex-col items-start justify-start gap-5" data-status="Done" ></div>
                 </div>

@@ -13,12 +13,12 @@ export function dialog_setting() {
     const btn_annuler = document.createElement("bouton");
 
     dialog.id = "key_api_dialog";
-    dialog.className = "flex  flex-col items-center justify-center border-solid border-[#6F41EAff] border-[1px] rounded-md m-auto h-[40%] w-[30%] bg-[#EBF3FDff]";
+    dialog.className = "flex  flex-col items-center justify-center border-solid border-[#6F41EAff] border-[1px] rounded-md m-auto h-[40%] min-h-[260px] w-[90%] sm:w-[60%] lg:w-[30%] bg-[#EBF3FDff]";
 
     titre.textContent = "Votre key :";
     titre.className = "text-[20px] text-[#6F41EAff] font-bold mb-[20px] ";
     // bg-[#EBF3FDff]
-    input.className = " text-[15px] border-solid border-[#6F41EAff] border-[3px] rounded-md p-2 w-[300px] mb-[3px]";
+    input.className = " text-[15px] border-solid border-[#6F41EAff] border-[3px] rounded-md p-2 w-[240px] sm:w-[300px] mb-[3px]";
     input.type = "password";
     input.id = "key";
     input.name = "key_api";
@@ -142,7 +142,7 @@ export async function affiche_projet(parent, getAll) {
             const btn_open = document.createElement("button");
             const btn_delete = document.createElement("button");
 
-            parent.className = "grid-cols-3 grid m-10 mx-40 gap-10"
+            parent.className = "grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 m-4 sm:m-10 lg:mx-20 xl:mx-40 gap-6 sm:gap-10"
 
             div.className = "flex flex-col justify-start items-start gap-5 border-[#6F41EAff] border-[1px]  rounded-lg p-7";
 
@@ -197,7 +197,7 @@ export async function cart_task(parent, filtrage, id, Statut) {
         div_titre.className = "flex gap-1"
 
         titre_task.textContent = task.title;
-        titre_task.className = "w-[250px] text-[15px] text-[#6F41EAff]";
+        titre_task.className = "w-[140px] sm:w-[200px] 2xl:w-[250px] text-[15px] text-[#6F41EAff]";
         id_task.textContent = task.id;
         id_task.className = "text-[7px] text-[#6F41EAff] opacity-50";
 
@@ -282,7 +282,7 @@ export async function cart_task(parent, filtrage, id, Statut) {
         deadline_task.textContent = task.deadline;
         deadline_task.className = "bg-[#6F41EAff] text-[10px] text-[#06255Bff] rounded-lg p-2";
 
-        div_footer.className = "flex justify-beetwen item-center gap-[20px]";
+        div_footer.className = "flex flex-wrap justify-beetwen item-center gap-[20px]";
         div_footer.appendChild(priority_task)
         div_footer.appendChild(importance_task)
         div_footer.appendChild(size_task)

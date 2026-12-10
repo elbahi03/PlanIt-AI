@@ -107,32 +107,32 @@
             </button>
         </div>
     </header>
-    <section class="p-[30px]  ml-[70px] w-full overflow-hidden">
-        <div class="flex justify-between w-full mb-[30px] pb-[15px] border-b border-[#6F41EAff] my-4">
-            <h1 class="text-[40px] text-[#6F41EAff] font-bold">Création votre projet : </h1>
+    <section class="p-[15px] sm:p-[30px]  ml-[70px] w-full min-w-0 overflow-hidden">
+        <div class="flex justify-between w-full mb-[30px] pb-[15px] border-b border-[#6F41EAff] my-4 gap-3">
+            <h1 class="text-[24px] sm:text-[32px] lg:text-[40px] text-[#6F41EAff] font-bold">Création votre projet : </h1>
         </div>
         <div class="w-full">
-            <div class="flex gap-[30px] items-center justify-center">
-                <div class="w-[30%] rounded-sm">
+            <div class="flex flex-col lg:flex-row gap-[30px] items-center justify-center">
+                <div class="w-[60%] sm:w-[40%] lg:w-[30%] rounded-sm">
                     <img src="./assets/img/image.png" alt="" width="100%" class="rounded-lg">
                 </div>
-                <div class="w-[100%] h-full">
+                <div class="w-full h-full">
                     <form id="form_creer" action="#" novalidate class=" p-[20px] border-[#6F41EAff] border-[1px] rounded-lg w-full">
                         <div class="">
                         <!-- premier etape -->
-                        <div class="tab flex flex-col  items-start justify-center gap-[5px] hidden ml-[20%]">
+                        <div class="tab flex flex-col  items-start justify-center gap-[5px] hidden md:ml-[20%]">
                             <label for="nom" class="text-[17px] text-[#6F41EAff]">nom du projet : </label>
-                            <input type="text" name="nom" id="nom" placeholder=" ecrire votre nom" required class=" p-[10px] w-[80%] text-[17px] border-[#6F41EAff] border-[1px] rounded-lg">
+                            <input type="text" name="nom" id="nom" placeholder=" ecrire votre nom" required class=" p-[10px] w-full md:w-[80%] text-[17px] border-[#6F41EAff] border-[1px] rounded-lg">
                             <label for="description" class="text-[17px] text-[#6F41EAff]" >description : </label>
-                            <textarea name="description" id="description" placeholder="decrire votre projet" required class=" p-[10px] w-[80%] text-[17px] border-[#6F41EAff] border-[1px] rounded-lg h-[100px]"></textarea>
+                            <textarea name="description" id="description" placeholder="decrire votre projet" required class=" p-[10px] w-full md:w-[80%] text-[17px] border-[#6F41EAff] border-[1px] rounded-lg h-[100px]"></textarea>
                         </div>
                         <!-- deuxieme etape -->
-                        <div class="tab flex flex-col  items-start justify-center gap-[5px] hidden  ml-[20%]">
+                        <div class="tab flex flex-col  items-start justify-center gap-[5px] hidden  md:ml-[20%]">
                             <label for="brief" class="text-[17px] text-[#6F41EAff]" >brief complet : </label>
-                            <textarea name="brief" id="brief" placeholder="ecrire votre brief" required minlength="100" class=" p-[10px] w-[80%] text-[17px] border-[#6F41EAff] border-[1px] rounded-lg h-[300px]"></textarea>
+                            <textarea name="brief" id="brief" placeholder="ecrire votre brief" required minlength="100" class=" p-[10px] w-full md:w-[80%] text-[17px] border-[#6F41EAff] border-[1px] rounded-lg h-[300px]"></textarea>
                         </div>
                         <!-- troisieme etape -->
-                        <div class="tab flex flex-col  items-start justify-center gap-[10px] hidden  ml-[20%]">
+                        <div class="tab flex flex-col  items-start justify-center gap-[10px] hidden  md:ml-[20%]">
                             
                                 <div>
                                     <label for="duree" class="text-[17px] text-[#6F41EAff]" >durée (en jours) : </label>
@@ -158,7 +158,7 @@
                             
                         </div>
                         <!-- btns -->
-                        <div class="flex justify-end mr-[20%] mt-[20px] gap-4"> 
+                        <div class="flex justify-end md:mr-[20%] mt-[20px] gap-4"> 
                             <button type="button" id="Retour" class="  text-[15px] text-[#6F41EAff] text-center bg-[#EBF3FDff] h-[auto] w-[auto] p-[10px] rounded-lg translate-[0.3s] hover:scale-[1.1]">Retour</button>
                             <button type="button" id="Suivant" class="  text-[15px] text-[#EBF3FDff] text-center bg-[#6F41EAff] h-[auto] w-[auto] p-[10px] border-[#EBF3FDff] border-[1px] rounded-lg translate-[0.3s] hover:scale-[1.1]">Suivant</button>
                         </div>
